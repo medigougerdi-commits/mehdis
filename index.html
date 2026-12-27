@@ -26,7 +26,7 @@ header{display:grid;grid-template-rows:1fr 1fr 1fr;min-height:100vh;min-height:1
 .g>.w,.rd>.w,main,.clip{background:var(--glass);-webkit-backdrop-filter:blur(7px) saturate(1.4);backdrop-filter:blur(7px) saturate(1.4);border:1px solid #ffffff59;border-radius:20px;box-shadow:0 10px 30px #0007,inset 0 1px 0 #ffffff66}
 .g>.w,.rd>.w{padding:12px 14px}
 .me{text-align:center;font-size:25px;line-height:1.25;font-weight:800;letter-spacing:.12em;color:#ffd35c;text-shadow:0 1px 0 #8a5200,0 3px 6px #000c;border-bottom:1px solid #ffd35c80;padding-bottom:5px;margin-bottom:6px}
-.me{position:relative}#gear{position:absolute;right:-6px;top:-7px;width:44px;height:44px;min-height:44px;padding:0;background:none;color:#ffd35c;display:grid;place-items:center}
+.me{position:relative}#gear{position:absolute;right:-6px;top:-7px;height:44px;min-height:44px;padding:0 10px 0 0;background:none;color:#ffd35c;display:flex;align-items:center;gap:4px}#gear span{font-size:12px;line-height:1.15;letter-spacing:0;font-weight:600;color:#fff;text-align:right;text-shadow:0 1px 3px #000}#gear .ar{width:18px;height:18px}@media(max-width:520px){.me{text-align:left}}
 #set{max-width:380px}#ll{margin:0 0 8px}#langs{display:grid;gap:10px}#langs button{background:#ffffff1f;color:#fff;border:1px solid #ffffff4d}#langs button[aria-pressed=true]{background:linear-gradient(#ffdf80,#f0a51c);color:#1d1400}
 .g h1{font-size:28px;line-height:1.2;text-shadow:0 2px 6px #000a}
 header form input{background:#ffffff24;color:#fff;border:1px solid #ffffff80}
@@ -99,8 +99,8 @@ a{color:#ffdc85}a.btn{color:#fff}a.sec{color:var(--ink)}
 <header>
 <div class="g"><div class="w">
 <p id="prev" class="warn">اینجا فقط پیش‌نمایش است و جستجو و دانلود کار نمی‌کند. برنامه را از آدرس اینترنتی خودش (مثل GitHub Pages) باز کنید.</p>
-<div class="me" dir="ltr">MEHDI.G<button id="gear" type="button" aria-label="تنظیمات"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.9 2.9M16.200 16.200l2.900 2.900M4.900 19.100l2.900-2.900M16.200 7.800l2.900-2.900"/></svg></button></div>
-<h1>Mehdis <small id="ver">v16</small></h1>
+<div class="me" dir="ltr">MEHDI.G<button id="gear" type="button" aria-label="تنظیمات"><span lang="en">Select<br>language</span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.9 2.9M16.200 16.200l2.900 2.900M4.900 19.100l2.900-2.900M16.200 7.800l2.900-2.900"/></svg></button></div>
+<h1>Mehdis <small id="ver">v17</small></h1>
 <p>لینک را بچسبانید یا جستجو کنید، بعد دانلود کنید.</p>
 <form id="lform"><input id="url" type="text" inputmode="url" dir="ltr" autocapitalize="off" autocomplete="off" placeholder="https://" aria-label="لینک" enterkeyhint="go"><button class="go">دریافت / دانلود</button></form>
 <p id="lmsg" role="status">لینک Internet Archive، Wikimedia Commons یا لینک مستقیم فایل خودتان</p>
