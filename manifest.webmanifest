@@ -1,0 +1,27 @@
+{
+ "id": "./",
+ "name": "Mehdis",
+ "short_name": "Mehdis",
+ "description": "جستجو و دانلود فیلم، ویدیو و موسیقی با مجوز آزاد",
+ "lang": "fa",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#17120c",
+ "theme_color": "#1f7a33",
+ "icons": [
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
