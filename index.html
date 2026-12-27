@@ -87,6 +87,7 @@ a{color:#ffdc85}a.btn{color:#fff}a.sec{color:var(--ink)}
 @media(prefers-reduced-transparency:reduce){.g>.w,.rd>.w,main,.clip{background:#17120c}}
 @media(max-height:640px){header{grid-template-rows:auto 40vh auto}}
 @media(max-height:760px){.g h1+p{display:none}.g h1{font-size:22px}.me{font-size:22px;padding-bottom:2px;margin-bottom:3px}}
+#sav{max-width:420px;background:#17120cf7}#savb{display:grid;gap:12px}#savb .row{gap:10px}#savb .row>button{min-height:56px;font-size:18px}#savb .q{font-size:20px;font-weight:800;text-align:center}#savb .ok,#savb .big{flex:1 1 100%}#savb button.ok{min-height:64px;font-size:20px;font-weight:800}#savb .todo{background:#ffc53d;color:#1d1400;border-radius:12px;padding:10px 12px;font-weight:600}#savb video{max-height:26vh;margin:0}#savt{direction:ltr;font-size:14px;overflow-wrap:anywhere;margin:0}
 #ins{max-width:400px}#ins .in{display:grid;gap:12px;text-align:center}#ins img{width:92px;height:92px;border-radius:21px;margin:4px auto 0;box-shadow:0 6px 18px #0009}#ins h2,#ins p{margin:0}
 #insgo{font-size:19px;min-height:56px;background:linear-gradient(#ffdf80,#f0a51c);color:#1d1400;font-weight:800}
 .steps{display:grid;gap:8px;list-style:none;padding:0;margin:0;text-align:start;counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr) 30px;gap:10px;align-items:center;background:var(--soft);border-radius:12px;padding:10px 12px}
@@ -99,7 +100,7 @@ a{color:#ffdc85}a.btn{color:#fff}a.sec{color:var(--ink)}
 <div class="g"><div class="w">
 <p id="prev" class="warn">اینجا فقط پیش‌نمایش است و جستجو و دانلود کار نمی‌کند. برنامه را از آدرس اینترنتی خودش (مثل GitHub Pages) باز کنید.</p>
 <div class="me" dir="ltr">MEHDI.G<button id="gear" type="button" aria-label="تنظیمات"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.9 2.9M16.200 16.200l2.900 2.900M4.900 19.100l2.900-2.900M16.200 7.800l2.900-2.900"/></svg></button></div>
-<h1>Mehdis <small id="ver">v15</small></h1>
+<h1>Mehdis <small id="ver">v16</small></h1>
 <p>لینک را بچسبانید یا جستجو کنید، بعد دانلود کنید.</p>
 <form id="lform"><input id="url" type="text" inputmode="url" dir="ltr" autocapitalize="off" autocomplete="off" placeholder="https://" aria-label="لینک" enterkeyhint="go"><button class="go">دریافت / دانلود</button></form>
 <p id="lmsg" role="status">لینک Internet Archive، Wikimedia Commons یا لینک مستقیم فایل خودتان</p>
@@ -139,9 +140,10 @@ a{color:#ffdc85}a.btn{color:#fff}a.sec{color:var(--ink)}
 <label for="kpb">کلید Pixabay</label><input id="kpb" type="text" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false"><a href="https://pixabay.com/api/docs/" target="_blank" rel="noopener">گرفتن کلید</a>
 <p class="m">کلید فقط در همین گوشی ذخیره می‌شود. آن را در GitHub نگذارید و برای کسی نفرستید.</p><button class="go">ذخیره کلیدها</button><p id="kmsg" role="status"></p></form>
 <div id="diag" style="display:grid;gap:8px;margin-top:18px;border-top:1px solid var(--line);padding-top:14px"><p class="m" style="margin:0">اگر چیزی دانلود نمی‌شود، این آزمایش را بزنید و عکس نتیجه را بفرستید.</p><button type="button" class="sec" id="testb">آزمایش اتصال</button><p id="test" role="status"></p></div></div></dialog>
+<dialog id="sav" aria-labelledby="savt"><div class="in"><div class="top"><p id="savt"></p><button class="x" id="savx" type="button">بستن</button></div><div id="savb"></div></div></dialog>
 <dialog id="ins" aria-labelledby="inst"><div class="in"><img src="icon-512.png" alt=""><h2 id="inst">نصب Mehdis</h2><p id="insm" role="status"></p>
 <button id="insgo" type="button">نصب</button>
-<ol class="steps" id="st-ios" hidden><li><span>دکمه Share را بزنید. اگر آن را نمی‌بینید، اول سه‌نقطه را بزنید.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li><li><span>پایین بروید و «Add to Home Screen» را بزنید. اگر نبود، اول «View More» را بزنید.</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></li><li><span>بالای صفحه «Add» را بزنید. تمام شد.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></li></ol>
+<ol class="steps" id="st-ios" hidden><li><span>دکمه Share را بزنید. اگر آن را نمی‌بینید، اول سه‌نقطه یا سه خط کنار آدرس را بزنید.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li><li><span>پایین بروید و «Add to Home Screen» را بزنید. اگر نبود، اول «View More» را بزنید.</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></li><li><span>بالای صفحه «Add» را بزنید. تمام شد.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></li></ol>
 <ol class="steps" id="st-and" hidden><li><span>منوی سه‌نقطه مرورگر را بزنید.</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></li><li><span>«Install app» یا «Add to Home screen» را بزنید.</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></li><li><span>«Install» را بزنید. تمام شد.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></li></ol>
 <a class="btn" id="inso" hidden>باز کردن در Chrome</a><button id="insc" class="sec" type="button" hidden>کپی لینک برنامه</button>
 <button id="insx" class="sec" type="button">فعلاً نه</button></div></dialog>
@@ -150,7 +152,8 @@ a{color:#ffdc85}a.btn{color:#fff}a.sec{color:var(--ink)}
 {
 const $=i=>document.getElementById(i);
 // Persian text -> [English, Swedish]
-const DICT={"نصب Mehdis": ["Install Mehdis", "Installera Mehdis"], "نصب": ["Install", "Installera"], "فعلاً نه": ["Not now", "Inte nu"], "باز کردن در Chrome": ["Open in Chrome", "Öppna i Chrome"], "کپی لینک برنامه": ["Copy app link", "Kopiera länken till appen"], "دکمه Share را بزنید. اگر آن را نمی‌بینید، اول سه‌نقطه را بزنید.": ["Tap Share. If you do not see it, tap the three dots first.", "Tryck på Dela. Om du inte ser knappen trycker du först på de tre punkterna."], "پایین بروید و «Add to Home Screen» را بزنید. اگر نبود، اول «View More» را بزنید.": ["Scroll down and tap “Add to Home Screen”. If it is missing, tap “View More” first.", "Bläddra ner och tryck på ”Lägg till på hemskärmen”. Om valet saknas trycker du först på ”Visa fler”."], "بالای صفحه «Add» را بزنید. تمام شد.": ["Tap “Add” at the top. That is all.", "Tryck på ”Lägg till” högst upp. Klart."], "منوی سه‌نقطه مرورگر را بزنید.": ["Tap the browser’s three-dot menu.", "Tryck på webbläsarens meny med tre punkter."], "«Install app» یا «Add to Home screen» را بزنید.": ["Tap “Install app” or “Add to Home screen”.", "Tryck på ”Installera app” eller ”Lägg till på startskärmen”."], "«Install» را بزنید. تمام شد.": ["Tap “Install”. That is all.", "Tryck på ”Installera”. Klart."], "رایگان است و مثل یک برنامه روی صفحه گوشی می‌ماند.": ["It is free and stays on your home screen like any app.", "Den är gratis och ligger på hemskärmen som en vanlig app."], "آیفون اجازه نصب با یک دکمه را نمی‌دهد. این سه کار را انجام دهید:": ["iPhone does not allow one-tap install. Do these three steps:", "iPhone tillåter inte installation med ett tryck. Gör så här i tre steg:"], "این سه کار را انجام دهید:": ["Do these three steps:", "Gör så här i tre steg:"], "این صفحه داخل برنامه دیگری باز شده است. لینک را کپی کنید و در Safari باز کنید.": ["This page is open inside another app. Copy the link and open it in Safari.", "Sidan är öppen inuti en annan app. Kopiera länken och öppna den i Safari."], "این صفحه داخل برنامه دیگری باز شده است. اول آن را در Chrome باز کنید.": ["This page is open inside another app. Open it in Chrome first.", "Sidan är öppen inuti en annan app. Öppna den i Chrome först."], "نصب شد. Mehdis را از صفحه اصلی گوشی باز کنید.": ["Installed. Open Mehdis from your home screen.", "Installerad. Öppna Mehdis från hemskärmen."], "بزن روی لینک و «نصب» را انتخاب کن:": ["Open the link and tap “Install”:", "Öppna länken och tryck på ”Installera”:"],
+const DICT={"هنوز ذخیره نشده است.": ["Not saved yet.", "Inte sparad än."], "اگر «Save Video» را زدید، ویدیو در برنامه Photos است.": ["If you tapped “Save Video”, the video is in the Photos app.", "Om du tryckte på ”Spara video” finns videon i appen Bilder."],
+"نصب Mehdis": ["Install Mehdis", "Installera Mehdis"], "نصب": ["Install", "Installera"], "فعلاً نه": ["Not now", "Inte nu"], "باز کردن در Chrome": ["Open in Chrome", "Öppna i Chrome"], "کپی لینک برنامه": ["Copy app link", "Kopiera länken till appen"], "دکمه Share را بزنید. اگر آن را نمی‌بینید، اول سه‌نقطه یا سه خط کنار آدرس را بزنید.": ["Tap Share. If you do not see it, tap the three dots or the three lines by the address first.", "Tryck på Dela. Om du inte ser knappen trycker du först på de tre punkterna eller de tre strecken vid adressen."], "پایین بروید و «Add to Home Screen» را بزنید. اگر نبود، اول «View More» را بزنید.": ["Scroll down and tap “Add to Home Screen”. If it is missing, tap “View More” first.", "Bläddra ner och tryck på ”Lägg till på hemskärmen”. Om valet saknas trycker du först på ”Visa fler”."], "بالای صفحه «Add» را بزنید. تمام شد.": ["Tap “Add” at the top. That is all.", "Tryck på ”Lägg till” högst upp. Klart."], "منوی سه‌نقطه مرورگر را بزنید.": ["Tap the browser’s three-dot menu.", "Tryck på webbläsarens meny med tre punkter."], "«Install app» یا «Add to Home screen» را بزنید.": ["Tap “Install app” or “Add to Home screen”.", "Tryck på ”Installera app” eller ”Lägg till på startskärmen”."], "«Install» را بزنید. تمام شد.": ["Tap “Install”. That is all.", "Tryck på ”Installera”. Klart."], "رایگان است و مثل یک برنامه روی صفحه گوشی می‌ماند.": ["It is free and stays on your home screen like any app.", "Den är gratis och ligger på hemskärmen som en vanlig app."], "آیفون اجازه نصب با یک دکمه را نمی‌دهد. این سه کار را انجام دهید:": ["iPhone does not allow one-tap install. Do these three steps:", "iPhone tillåter inte installation med ett tryck. Gör så här i tre steg:"], "این سه کار را انجام دهید:": ["Do these three steps:", "Gör så här i tre steg:"], "این صفحه داخل برنامه دیگری باز شده است. لینک را کپی کنید و در Safari باز کنید.": ["This page is open inside another app. Copy the link and open it in Safari.", "Sidan är öppen inuti en annan app. Kopiera länken och öppna den i Safari."], "این صفحه داخل برنامه دیگری باز شده است. اول آن را در Chrome باز کنید.": ["This page is open inside another app. Open it in Chrome first.", "Sidan är öppen inuti en annan app. Öppna den i Chrome först."], "نصب شد. Mehdis را از صفحه اصلی گوشی باز کنید.": ["Installed. Open Mehdis from your home screen.", "Installerad. Öppna Mehdis från hemskärmen."], "بزن روی لینک و «نصب» را انتخاب کن:": ["Open the link and tap “Install”:", "Öppna länken och tryck på ”Installera”:"],
 "آزمایش اتصال": ["Connection test", "Testa anslutningen"], "در حال آزمایش…": ["Testing…", "Testar…"], "نسخه": ["Version", "Version"], "آدرس برنامه": ["App address", "Appens adress"], "جستجو در Internet Archive": ["Search on Internet Archive", "Sökning på Internet Archive"], "اطلاعات فایل": ["File details", "Filuppgifter"], "دانلود فایل آزمایشی": ["Test file download", "Nedladdning av testfil"], "درست کار می‌کند": ["works", "fungerar"], "کار نمی‌کند": ["does not work", "fungerar inte"], "اگر چیزی دانلود نمی‌شود، این آزمایش را بزنید و عکس نتیجه را بفرستید.": ["If nothing downloads, run this test and send a picture of the result.", "Kör testet om inget laddas ner och skicka en bild på resultatet."],"اینجا فقط پیش‌نمایش است و جستجو و دانلود کار نمی‌کند. برنامه را از آدرس اینترنتی خودش (مثل GitHub Pages) باز کنید.": ["This is only a preview, so search and download do not work here. Open the app from its own web address, such as GitHub Pages.", "Det här är bara en förhandsvisning, så sökning och nedladdning fungerar inte här. Öppna appen från dess egen webbadress, till exempel GitHub Pages."],"کجا ذخیره شود؟": ["Where do you want to save it?", "Var vill du spara?"], "دانلود کامل شد.": ["Download finished.", "Nedladdningen är klar."], "ذخیره در گالری": ["Save to gallery", "Spara i galleriet"], "ذخیره در فایل‌ها": ["Save to files", "Spara i Filer"], "برای ذخیره، دکمه سبز را بزنید.": ["Tap the green button to save.", "Tryck på den gröna knappen för att spara."], "در برنامه Photos آیفون آن را ببینید.": ["Find it in the iPhone Photos app.", "Den finns i appen Bilder på din iPhone."], "در برنامه Files، در پوشه‌ای که انتخاب کردید، آن را ببینید.": ["Find it in the Files app, in the folder you chose.", "Den finns i appen Filer, i mappen du valde."], "در پوشه‌ای که انتخاب کردید ذخیره شد:": ["Saved in the folder you chose:", "Sparad i mappen du valde:"], "فایل دانلودشده:": ["Downloaded file:", "Nedladdad fil:"],"همه منابع": ["All sources", "Alla källor"], "با کلید رایگان، ویدیوهای Pexels و Pixabay هم به جستجو اضافه می‌شوند.": ["With a free key, videos from Pexels and Pixabay are added to the search.", "Med en gratis nyckel kommer även videor från Pexels och Pixabay med i sökningen."], "کلید فقط در همین گوشی ذخیره می‌شود. آن را در GitHub نگذارید و برای کسی نفرستید.": ["The key is stored only on this phone. Do not put it on GitHub or send it to anyone.", "Nyckeln sparas bara i den här mobilen. Lägg den inte på GitHub och skicka den inte till någon."], "کلید Pexels": ["Pexels key", "Nyckel till Pexels"], "کلید Pixabay": ["Pixabay key", "Nyckel till Pixabay"], "گرفتن کلید": ["Get a key", "Skaffa nyckel"], "ذخیره کلیدها": ["Save keys", "Spara nycklarna"], "کلیدها ذخیره شدند.": ["Keys saved.", "Nycklarna är sparade."], "برای این منبع، اول کلید رایگان را در تنظیمات (چرخ‌دنده) وارد کنید.": ["Add the free key for this source in Settings (the gear) first.", "Lägg först in den gratis nyckeln för källan i Inställningar (kugghjulet)."], "کلید این منبع درست نیست. آن را در تنظیمات بررسی کنید: ": ["The key for this source is not valid. Check it in Settings: ", "Nyckeln till källan är inte giltig. Kontrollera den i Inställningar: "], "سقف جستجو در این منبع پر شده است. کمی بعد دوباره امتحان کنید: ": ["The search limit for this source is reached. Try again later: ", "Sökgränsen för källan är nådd. Försök igen senare: "], "ویدیوها از:": ["Videos from:", "Videor från:"], "افزودن Pexels و Pixabay": ["Adding Pexels and Pixabay", "Lägg till Pexels och Pixabay"], "در pexels.com/api یا pixabay.com/api/docs حساب رایگان بسازید و کلید (API key) را کپی کنید.": ["Create a free account at pexels.com/api or pixabay.com/api/docs and copy the API key.", "Skapa ett gratis konto på pexels.com/api eller pixabay.com/api/docs och kopiera API-nyckeln."], "در Mehdis چرخ‌دنده را بزنید، کلید را در فیلد همان سایت بچسبانید و «ذخیره کلیدها» را بزنید.": ["Tap the gear in Mehdis, paste the key in that site’s field and tap “Save keys”.", "Tryck på kugghjulet i Mehdis, klistra in nyckeln i rätt fält och tryck på ”Spara nycklarna”."], "بخش «ویدیو» را باز کنید و جستجو کنید. هر کس باید کلید خودش را بگیرد.": ["Open “Videos” and search. Everyone needs their own key.", "Öppna ”Video” och sök. Alla behöver en egen nyckel."], "Pexels و Pixabay: استفاده رایگان است، ولی فروش نسخه بدون تغییر مجاز نیست. شرایط کامل در لینک مجوز هر ویدیو است.": ["Pexels and Pixabay: free to use, but you may not sell unchanged copies. See the license link on each video for the full terms.", "Pexels och Pixabay: fritt att använda, men oförändrade kopior får inte säljas. Alla villkor finns i licenslänken på varje video."],"کپشن": ["Caption", "Bildtext"], "کپی کپشن": ["Copy caption", "Kopiera bildtexten"], "کپی شد": ["Copied", "Kopierad"], "کپشنی برای این اثر ثبت نشده است.": ["No caption is recorded for this work.", "Ingen bildtext är angiven för verket."], "عنوان": ["Title", "Titel"], "سازنده": ["Creator", "Skapare"], "تاریخ": ["Date", "Datum"], "مجوز": ["License", "Licens"], "صفحه اصلی": ["Original page", "Originalsida"], "برچسب‌ها": ["Tags", "Taggar"], "نام فایل": ["File name", "Filnamn"], "برای ذخیره کپشن، دکمه «کپشن» را بزنید.": ["To save the caption, tap “Caption”.", "Tryck på ”Bildtext” för att spara bildtexten."], "کپشن هم ذخیره شد.": ["The caption was saved too.", "Bildtexten sparades också."], "کپشن و اطلاعات کلیپ در یک فایل متنی کنار ویدیو یا موسیقی ذخیره می‌شود. در آیفون، پس از ذخیره در گالری دکمه «کپشن» را بزنید.": ["The caption and clip details are saved in a text file with the video or music. On iPhone, tap “Caption” after saving to the gallery.", "Bildtexten och uppgifterna om klippet sparas i en textfil tillsammans med videon eller musiken. På iPhone trycker du på ”Bildtext” när du har sparat i galleriet."],"گالری": ["Gallery", "Galleri"], "فایل‌ها": ["Files", "Filer"], "در منوی آیفون «Save Video» را بزنید.": ["Tap “Save Video” in the iPhone menu.", "Tryck på ”Spara video” i iPhone-menyn."], "در منوی آیفون «Save to Files» را بزنید.": ["Tap “Save to Files” in the iPhone menu.", "Tryck på ”Spara i Filer” i iPhone-menyn."], "ویدیو به پوشه Downloads فرستاده شد. معمولاً در گالری هم دیده می‌شود.": ["The video was sent to Downloads. It usually shows in the gallery too.", "Videon skickades till nedladdningarna. Den syns oftast även i galleriet."], "فایل به پوشه Downloads فرستاده شد.": ["The file was sent to Downloads.", "Filen skickades till nedladdningarna."], "فایل ذخیره شد.": ["File saved.", "Filen är sparad."], "این ویدیو نسخه MP4 ندارد.": ["This video has no MP4 version.", "Videon finns inte i MP4."], "ذخیره نشد. دوباره امتحان کنید.": ["It was not saved. Try again.", "Filen sparades inte. Försök igen."],
 "لینک را بچسبانید یا جستجو کنید، بعد دانلود کنید.": ["Paste a link or search, then download.","Klistra in en länk eller sök."
 ],
@@ -438,7 +441,7 @@ async function files(it){
   if(it.files)return it.files;
   const d=await json('https://archive.org/metadata/'+encodeURIComponent(it.id));
   const x=d.metadata||{};it.desc=[].concat(x.description||[]).map(rich).join('\n\n');it.date=one(x.date||x.year);it.tags=one(x.subject);
-  const fs=(d.files||[]).filter(f=>f.private!=='true'&&f.private!==true&&rank(f)<99).map(f=>({url:'https://archive.org/download/'+encodeURIComponent(it.id)+'/'+f.name.split('/').map(encodeURIComponent).join('/'),name:f.name.split('/').pop(),size:+f.size||0,label:f.format||''}));
+  const fs=(d.files||[]).filter(f=>f.private!=='true'&&f.private!==true&&rank(f)<99).map(f=>({url:'https://archive.org/download/'+encodeURIComponent(it.id)+'/'+f.name.split('/').map(encodeURIComponent).join('/'),name:f.name.split('/').pop(),size:+f.size||0,label:f.format||''})).sort((a,b)=>/h\.264/i.test(b.label)-/h\.264/i.test(a.label));
   return it.files=order(fs);
 }
 function card(it){
@@ -450,7 +453,7 @@ function card(it){
   b.append(t);b.onclick=()=>open(it);return b;
 }
 async function search(more){
-  if(!more){q=$('q').value.trim();page=0;$('list').replaceChildren();if(q)$('status').scrollIntoView({block:'center'})}
+  if(!more){q=$('q').value.trim();page=0;$('list').replaceChildren();if(q)$('status').scrollIntoView({block:'center'});$('q').value=''}
   if(!q){$('status').textContent=T('اول یک کلمه برای جستجو بنویسید.');$('more').hidden=true;run++;return}
   const me=++run,s=$('src').value;$('more').hidden=true;$('status').textContent=T('در حال جستجو…');
   const need=k=>k in keys&&!keys[k],use=SRC[kind].filter(k=>(s==='all'||s===k)&&!need(k));
@@ -464,7 +467,7 @@ async function search(more){
     if(j[2]in keys&&/^(400|401|403)$/.test(c))extra+=' '+T('کلید این منبع درست نیست. آن را در تنظیمات بررسی کنید: ')+j[0]+'.';else if(c==='429')extra+=' '+T('سقف جستجو در این منبع پر شده است. کمی بعد دوباره امتحان کنید: ')+j[0]+'.';else bad.push(j[0])});
   for(let i=0;i<N;i++)for(const r of ok)if(r.items[i])$('list').append(card(r.items[i]));
   const n=$('list').childElementCount;
-  $('status').textContent=(!ok.length?extra&&!bad.length?'':T('اتصال برقرار نشد. اینترنت را بررسی کنید و دوباره جستجو کنید.'):n?fa(n)+T(' نتیجه'):T('چیزی پیدا نشد. یک کلمه انگلیسی یا منبع دیگر را امتحان کنید.'))+(ok.length&&bad.length?T(' پاسخی از ')+bad.join(T(' و '))+T(' نیامد.'):'')+extra;
+  $('status').textContent=(!ok.length?extra&&!bad.length?'':T('اتصال برقرار نشد. اینترنت را بررسی کنید و دوباره جستجو کنید.'):n?fa(n)+T(' نتیجه')+' · '+q:T('چیزی پیدا نشد. یک کلمه انگلیسی یا منبع دیگر را امتحان کنید.'))+(ok.length&&bad.length?T(' پاسخی از ')+bad.join(T(' و '))+T(' نیامد.'):'')+extra;
   if(ok.length)page++;
   $('more').hidden=!ok.some(r=>r.more);
 }
@@ -487,7 +490,7 @@ function row(f,it){
   const d=el('div','f'),r=el('div','row'),play=el('button','sec',T('پخش')),dl=el('button','go',T('دانلود')),out=el('div');
   out.setAttribute('role','status');
   d.append(el('div','n',f.name),el('div','m',[ext(f.name).toUpperCase(),f.label,f.size?(f.approx?T('حدود '):'')+size(f.size):''].filter(Boolean).join(' · ')),r,out);
-  r.append(play,dl,link(f.open||f.url,'btn sec',T('لینک مستقیم')));
+  r.append(play,dl);
   play.onclick=()=>{$('body').querySelectorAll('video,audio').forEach(m=>{m.pause();m.remove()});const m=el(/^(mp3|m4a|og[ga]|opus|wav|flac)$/.test(ext(f.name))?'audio':'video');m.controls=true;m.playsInline=true;m.onerror=()=>{m.remove();out.textContent=T('این قالب در گوشی شما پخش نمی‌شود. قالب دیگری را امتحان کنید.')};m.src=f.url;r.before(m);m.play().catch(()=>{})};
   dl.onclick=()=>download(f,out,dl,it);return d;
 }
@@ -495,17 +498,23 @@ const big=()=>T('این فایل برای دانلود داخل برنامه ب�
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const isAudio=n=>/^(mp3|m4a|og[ga]|opus|wav|flac)$/.test(ext(n));
 // Step 1: choose where to save. The download starts only after the choice.
-function download(f,out,btn,it){
-  if(!f.approx&&f.size>MAX){out.textContent=big();return}
-  if(ctl){out.textContent=T('یک دانلود دیگر در حال انجام است. لطفاً صبر کنید.');return}
-  const row=el('div','row'),gal=el('button','go',T('گالری')),fil=el('button','go',T('فایل‌ها'));
+function download(f,src,btn,it){
+  if(ctl){src.textContent=T('یک دانلود دیگر در حال انجام است. لطفاً صبر کنید.');return}
+  if(!f.approx&&f.size>MAX){src.replaceChildren(big(),link(f.open||f.url,'btn go',T('لینک مستقیم')));return}
+  $('body').querySelectorAll('video,audio').forEach(m=>m.pause());
+  src.replaceChildren();
+  const out=$('savb'),row=el('div','row'),gal=el('button','go',T('گالری')),fil=el('button','go',T('فایل‌ها'));
   if(!isAudio(f.name))row.append(gal);row.append(fil);
   gal.onclick=()=>start(f,out,btn,it,'gal',null);
   fil.onclick=async()=>{let h=null;
     if(!IOS&&self.showSaveFilePicker){try{h=await showSaveFilePicker({suggestedName:f.name.replace(/[\\/:*?"<>|]/g,'_')})}catch(x){if(x.name==='AbortError')return}}
     start(f,out,btn,it,'fil',h)};
-  out.replaceChildren(el('div','st',T('کجا ذخیره شود؟')),row);
+  $('savt').textContent=f.name;out.replaceChildren(el('div','q',T('کجا ذخیره شود؟')),row);
+  // Closing the sheet cancels a running download; a finished one stays under the file so it can still be saved.
+  $('sav').onclose=()=>{if(ctl){ctl.abort();src.textContent=T('دانلود لغو شد.')}else if(out.querySelector('.bar.done')){out.querySelectorAll('video,audio').forEach(m=>m.pause());src.replaceChildren(...out.childNodes)}out.replaceChildren()};
+  $('sav').showModal();
 }
+$('savx').onclick=()=>$('sav').close();
 // archive.org/download/ may not be read by other sites; archive.org/cors/ is the archive's own path that allows it.
 async function grab(url,signal){
   const alt=url.replace(/^https:\/\/archive\.org\/download\//,'https://archive.org/cors/');let err;
@@ -540,9 +549,12 @@ async function start(f,out,btn,it,where,handle){
     row.append(capb);out.replaceChildren(t,bar,note,row,el('div','m',T('فایل دانلودشده:')+' '+file.name),view);
     if(IOS&&navigator.canShare?.({files:[file]})){
       const sv=el('button','ok',T(where==='gal'?'ذخیره در گالری':'ذخیره در فایل‌ها')),fs=where==='gal'||!navigator.canShare({files:[file,txt]})?[file]:[file,txt];
-      const hint=T('برای ذخیره، دکمه سبز را بزنید.')+' '+T(where==='gal'?'در منوی آیفون «Save Video» را بزنید.':'در منوی آیفون «Save to Files» را بزنید.');
-      note.textContent=hint;row.prepend(sv);
-      sv.onclick=async()=>{const a=await share(fs);if(a==='no')both();else if(a==='ok')note.textContent=where==='gal'?T('در برنامه Photos آیفون آن را ببینید.')+' '+T('برای ذخیره کپشن، دکمه «کپشن» را بزنید.'):T('در برنامه Files، در پوشه‌ای که انتخاب کردید، آن را ببینید.')};
+      note.className='todo';note.textContent=T('هنوز ذخیره نشده است.')+' '+T('برای ذخیره، دکمه سبز را بزنید.')+' '+T(where==='gal'?'در منوی آیفون «Save Video» را بزنید.':'در منوی آیفون «Save to Files» را بزنید.');
+      row.prepend(sv);
+      const saved=()=>{note.textContent=where==='gal'?T('اگر «Save Video» را زدید، ویدیو در برنامه Photos است.')+' '+T('برای ذخیره کپشن، دکمه «کپشن» را بزنید.'):T('در برنامه Files، در پوشه‌ای که انتخاب کردید، آن را ببینید.')};
+      sv.onclick=async()=>{const a=await share(fs);if(a==='no')both();else if(a==='ok')saved()};
+      // Opens the iPhone save menu by itself when iOS still allows it; otherwise the green button does it.
+      share(fs).then(a=>{if(a==='ok')saved()});
     }else if(handle){
       try{const w=await handle.createWritable();await w.write(file);await w.close();put(tu,txt.name);note.textContent=T('در پوشه‌ای که انتخاب کردید ذخیره شد:')+' '+(handle.name||file.name)+'. '+T('کپشن هم ذخیره شد.')}
       catch{both()}
@@ -555,13 +567,14 @@ async function start(f,out,btn,it,where,handle){
 const other=/\.(mov|webm|ogv|avi|mkv|mpe?g|m4v|wmv|3gp)$/i;
 const media=/\.(mp4|mp3|m4a|ogg|oga|opus|wav|flac)$/i;
 const PREVIEW=location.protocol!=='https:'&&!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)||/claude/i.test(location.hostname)||self!==top;
-const say=t=>{$('lmsg').textContent=t};
+let lt;const clearMsg=()=>{clearTimeout(lt);$('lmsg').textContent=T('لینک Internet Archive، Wikimedia Commons یا لینک مستقیم فایل خودتان')};
+$('url').onfocus=clearMsg;
 async function paste(){
   const raw=($('url').value.match(/https?:\/\/\S+/i)||[])[0]||($('url').value.trim()&&'https://'+$('url').value.trim());
   let u,path;try{u=new URL(raw);path=decodeURIComponent(u.pathname)}catch{$('url').value='';$('lmsg').textContent=(T('لینک درست نیست. آن را کامل کپی کنید.'));return}
-  // The field is always emptied for the next link; the link itself stays readable in any error message.
+  // The field is always emptied for the next link, and no trace of the old link is left on screen.
   $('url').value='';
-  const say=t=>{$('lmsg').textContent=t+(t===T('پیدا شد.')||t===T('در حال بررسی لینک…')?'':'\n'+u.hostname+(path.length>30?path.slice(0,30)+'…':path))};
+  const say=t=>{$('lmsg').textContent=t;clearTimeout(lt);if(t===T('پیدا شد.'))lt=setTimeout(clearMsg,4000)};
   if(PREVIEW){say(T('اینجا فقط پیش‌نمایش است و جستجو و دانلود کار نمی‌کند. برنامه را از آدرس اینترنتی خودش (مثل GitHub Pages) باز کنید.'));return}
   const h=u.hostname.toLowerCase(),on=(...a)=>a.some(d=>h===d||h.endsWith('.'+d));
   const g=on('instagram.com','cdninstagram.com')?'g-ig':on('facebook.com','fb.watch','fb.com','fbcdn.net')?'g-fb':on('youtube.com','youtu.be','googlevideo.com')?'g-yt':'';
@@ -635,9 +648,12 @@ $('langs').onclick=e=>{const b=e.target.closest('button');if(!b)return;lang=b.da
 }
 applyLang();
 $('prev').hidden=!PREVIEW;
-$('form').onsubmit=e=>{e.preventDefault();$('q').blur();search()};
-$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;srcOpts();for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);if($('q').value.trim())search()};
-$('src').onchange=()=>{if($('q').value.trim())search()};
+$('form').onsubmit=e=>{e.preventDefault();const v=$('q').value.trim();$('q').blur();
+  if(/^(https?:\/\/|www\.)\S+$/i.test(v)){$('q').value='';$('url').value=v;$('lform').scrollIntoView({block:'center'});paste();return}
+  search()};
+const again=()=>{const v=$('q').value.trim()||q;if(v){$('q').value=v;search()}};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;srcOpts();for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);again()};
+$('src').onchange=again;
 $('more').onclick=()=>search(true);
 $('close').onclick=()=>$('dlg').close();
 $('dlg').onclose=()=>{view++;ctl?.abort();$('body').querySelectorAll('video,audio').forEach(m=>{m.pause();m.removeAttribute('src')});$('body').replaceChildren();urls.forEach(u=>URL.revokeObjectURL(u));urls=[]};
