@@ -1,5 +1,5 @@
 // Keeps the app opening without internet. Always takes the newest version when online.
-const C='mehdis-25',FILES=['./','video.html','manifest.webmanifest','icon-512.png','bg-tall.jpg','bg-wide.jpg'];
+const C='mehdis-26',FILES=['./','video.html','manifest.webmanifest','icon-512.png','bg-tall.jpg','bg-wide.jpg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('mehdis-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
